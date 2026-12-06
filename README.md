@@ -5,7 +5,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cpython%2Cdart%2Ccpp&theme=dark">
-    <img alt="JavaScript, Python, Dart, C++" src="https://skillicons.dev/icons?i=js%2Cpython%2Cdart%2Ccpp&theme=light" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cpython%2Cdart%2Ccpp%2Csupabase&theme=dark">
+    <img alt="JavaScript, Python, Dart, C++, Supabase" src="https://skillicons.dev/icons?i=js%2Cpython%2Cdart%2Ccpp%2Csupabase&theme=light" height="48">
   </picture>
 </p>
